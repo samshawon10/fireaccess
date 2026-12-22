@@ -11,7 +11,7 @@
     "templates"
   ],
   "scripts": {
-    "build": "node init && tsup src/index.ts --format esm --clean --target node20",
+    "build": "tsup src/index.ts --format esm --clean --target node20",
     "clean": "rimraf dist templates",
     "lint": "eslint src --max-warnings=0",
     "prepack": "node scripts/copy-templates.mjs && pnpm build",
